@@ -1,0 +1,33 @@
+# Environment variables
+.env
+
+# Node modules
+node_modules/
+
+# Logs
+data/logs/
+*.log
+
+# Credentials (encrypted but still don't commit)
+data/credentials/
+
+# Agent state
+data/state/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+coverage/
+.nyc_output/
+
+# Build
+dist/
+build/

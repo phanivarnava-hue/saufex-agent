@@ -1,0 +1,48 @@
+{
+  "name": "saufex-agent",
+  "version": "1.0.0",
+  "description": "CLI-based AI orchestrator for SAUFEX autonomous social media content posting",
+  "main": "src/cli/index.js",
+  "bin": {
+    "saufex-agent": "./bin/saufex-agent.js"
+  },
+  "scripts": {
+    "start": "node bin/saufex-agent.js",
+    "dev": "nodemon bin/saufex-agent.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "ai",
+    "orchestrator",
+    "social-media",
+    "automation",
+    "saufex",
+    "fimi",
+    "disinformation"
+  ],
+  "author": "phanivarnava-hue",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "axios": "^1.6.0",
+    "bottleneck": "^2.19.5",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "commander": "^11.0.0",
+    "cron-parser": "^4.8.0",
+    "dotenv": "^16.0.0",
+    "figlet": "^1.7.0",
+    "googleapis": "^128.0.0",
+    "inquirer": "^9.0.0",
+    "node-cron": "^3.0.0",
+    "ora": "^5.4.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

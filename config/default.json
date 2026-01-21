@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0",
+  "data_dir": "./data",
+  "ai": {
+    "provider": "anthropic",
+    "default_model": "claude-sonnet-4-5-20250929",
+    "default_temperature": 0.7,
+    "max_tokens": 2000,
+    "timeout": 60000
+  },
+  "scheduling": {
+    "default_timezone": "Europe/Brussels",
+    "check_interval_seconds": 60,
+    "max_posts_per_day": 3,
+    "min_interval_hours": 6
+  },
+  "content": {
+    "min_uniqueness_score": 0.7,
+    "history_days": 30,
+    "fact_check_enabled": true
+  },
+  "platforms": {
+    "linkedin": {
+      "rate_limit_per_day": 100,
+      "max_post_length": 3000,
+      "retry_attempts": 3,
+      "retry_delay_ms": 5000
+    },
+    "youtube": {
+      "rate_limit_per_day": 50,
+      "max_description_length": 5000,
+      "retry_attempts": 3
+    },
+    "soundcloud": {
+      "rate_limit_per_day": 50,
+      "max_description_length": 10000,
+      "retry_attempts": 3
+    }
+  },
+  "logging": {
+    "level": "info",
+    "console_enabled": true,
+    "file_enabled": true,
+    "max_file_size_mb": 10,
+    "max_files": 30
+  }
+}

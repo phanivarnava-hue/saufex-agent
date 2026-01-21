@@ -1,0 +1,73 @@
+{
+  "id": "educational-1769037349169",
+  "name": "educational",
+  "type": "educational",
+  "version": "1.0.0",
+  "created_at": "2026-01-21T23:15:49.168Z",
+  "updated_at": "2026-01-21T23:15:49.168Z",
+  "status": "paused",
+  "personality": {
+    "tone": "professional",
+    "style": "informative",
+    "voice": "authoritative but accessible",
+    "custom_instructions": "Focus on explaining FIMI framework and EU policy on disinformation defense. Use clear examples."
+  },
+  "content_strategy": {
+    "focus_areas": [
+      "FIMI framework explanation",
+      "Disinformation detection techniques",
+      "EU resilience building",
+      "Real-world case studies"
+    ],
+    "hashtag_strategy": "#SAUFEX #FIMI #Disinformation #EUResilience",
+    "call_to_action": true
+  },
+  "platforms": {
+    "linkedin": {
+      "enabled": true,
+      "post_format": "article",
+      "credentials_ref": "linkedin"
+    },
+    "youtube": {
+      "enabled": true,
+      "post_format": "description",
+      "credentials_ref": "youtube"
+    },
+    "soundcloud": {
+      "enabled": false
+    }
+  },
+  "scheduling": {
+    "enabled": true,
+    "cron": "0 10 * * 1,3,5",
+    "timezone": "Europe/Brussels",
+    "intelligent_timing": false,
+    "avoid_weekends": false,
+    "max_posts_per_day": 1,
+    "min_interval_hours": 24
+  },
+  "ai_config": {
+    "model": "claude-sonnet-4-5-20250929",
+    "temperature": 0.7,
+    "max_tokens": 2000,
+    "system_prompt_template": "educational"
+  },
+  "knowledge_sources": [
+    "data/knowledge/framework.json",
+    "data/knowledge/key-concepts.json",
+    "data/knowledge/use-cases.json"
+  ],
+  "content_rules": {
+    "avoid_repetition_days": 30,
+    "min_uniqueness_score": 0.7,
+    "fact_check_required": true,
+    "approval_required": false
+  },
+  "metrics": {
+    "total_posts": 0,
+    "last_post_at": null,
+    "next_post_at": null,
+    "success_rate": 0,
+    "error_count": 0
+  }
+}
